@@ -10,4 +10,4 @@ Use `<area>: <lowercase imperative summary>` for the subject, e.g. `zsh: add too
 
 ## Global agent instructions
 
-The global agent instructions live in the `agents/` package (`agents/.agents/AGENTS.md`, linked as `~/.claude/CLAUDE.md` for Claude Code and `~/.gemini/GEMINI.md` for Gemini CLI). Its tooling facts line must stay in sync with this repo. Update it whenever a tool is added or removed, or an alias that replaces a standard command changes.
+The global Claude Code instructions live in the `agents/` package (`agents/.claude/CLAUDE.md`, linked as `~/.claude/CLAUDE.md`). Its tooling facts line must stay in sync with this repo. Update it whenever an agent-usable CLI tool (not an interactive one like `fzf` or `lazygit`) is added or removed, or an alias that replaces a standard command changes.

@@ -6,3 +6,6 @@ scripts/**/*.local.sh
 
 # do not track local zsh config files
 zsh/.zsh/**/*.local.zsh
+
+# do not track local Claude Code instructions
+agents/.claude/*.local.md
